@@ -4,5 +4,8 @@
 # But not .py files
 !*.py
 
+# And not markdown files (README, documentation)
+!*.md
+
 # And not the .gitignore itself
 !.gitignore
